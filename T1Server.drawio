@@ -1,0 +1,1204 @@
+<mxfile host="app.diagrams.net" pages="6">
+  <diagram id="i0nuBrs0FmSYjSKM_jCX" name="페이지-2">
+    <mxGraphModel dx="1896" dy="1333" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=26;fontStyle=1;fontColor=#1F2937;" value="게임 서비스 인프라 아키텍처" vertex="1">
+          <mxGeometry height="50" width="800" x="550" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-2" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;fontColor=#64748B;" value="게임 앱 · AWS 게임 서버 · NCP 결제 서버 · NCP 로그 서버" vertex="1">
+          <mxGeometry height="30" width="800" x="550" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;fillOpacity=80;strokeColor=#94A3B8;strokeWidth=1.5;dashed=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=10;fontSize=15;fontStyle=1;fontColor=#475569;" value="CLIENT / USER ENVIRONMENT" vertex="1">
+          <mxGeometry height="175" width="760" x="570" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-4" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#64748B;strokeColor=#475569;fontSize=14;" value="&lt;b&gt;사용자&lt;/b&gt;&lt;br&gt;Player" vertex="1">
+          <mxGeometry height="95" width="65" x="690" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1F5FE;strokeColor=#0288D1;strokeWidth=2;fontSize=16;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;게임 앱&lt;/b&gt;&lt;br&gt;Game Client&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;사용자 단말&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="230" x="900" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=2;fontSize=14;align=center;verticalAlign=middle;" value="&lt;b&gt;Internet&lt;/b&gt;&lt;br&gt;외부 네트워크" vertex="1">
+          <mxGeometry height="75" width="105" x="1190" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-7" edge="1" parent="1" source="M_IgQXvmTYxPlBRCXjT2-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;startArrow=none;endArrow=block;endFill=1;strokeColor=#64748B;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#FFFFFF;" target="M_IgQXvmTYxPlBRCXjT2-5" value="앱 실행 / 사용자 입력">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF8E1;fillOpacity=35;strokeColor=#E6A23C;strokeWidth=2;dashed=1;verticalAlign=top;align=left;spacingLeft=18;spacingTop=14;fontSize=20;fontStyle=1;fontColor=#9A6700;" value="AWS CLOUD" vertex="1">
+          <mxGeometry height="570" width="650" x="70" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFDF5;strokeColor=#D6A64A;strokeWidth=1.5;dashed=1;verticalAlign=top;align=left;spacingLeft=12;spacingTop=10;fontSize=14;fontStyle=1;" value="AWS 환경&lt;br&gt;&lt;font style=&#39;font-size:11px&#39; color=&#39;#8A6D3B&#39;&gt;세부 네트워크 구성은 미정&lt;/font&gt;" vertex="1">
+          <mxGeometry height="450" width="580" x="105" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE8C2;strokeColor=#D97706;strokeWidth=2;fontSize=16;align=center;verticalAlign=middle;spacing=10;" value="&lt;b&gt;게임 서버&lt;/b&gt;&lt;br&gt;Game Server&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;게임 로직 처리 / 게임 앱 요청 처리&lt;/font&gt;" vertex="1">
+          <mxGeometry height="125" width="300" x="245" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#E6A23C;fontSize=13;align=left;verticalAlign=middle;spacing=12;" value="&lt;b&gt;배치 정보&lt;/b&gt;&lt;br&gt;• 클라우드 사업자: AWS&lt;br&gt;• 서버 역할: 게임 서비스 처리&lt;br&gt;• 로그 전달 대상: NCP 로그 서버&lt;br&gt;• OS / 런타임 / DB / VPC / Subnet: 미기재" vertex="1">
+          <mxGeometry height="115" width="500" x="145" y="725" as="geometry" />
+        </mxCell>
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;fillOpacity=28;strokeColor=#2E9D59;strokeWidth=2;dashed=1;verticalAlign=top;align=left;spacingLeft=18;spacingTop=14;fontSize=20;fontStyle=1;fontColor=#237A45;" value="NCP (NAVER CLOUD PLATFORM)" vertex="1">
+          <mxGeometry height="700" width="1030" x="800" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F7F0FA;fillOpacity=70;strokeColor=#B58AC8;strokeWidth=1.5;dashed=1;verticalAlign=top;align=left;spacingLeft=12;spacingTop=10;fontSize=15;fontStyle=1;fontColor=#70428A;" value="결제 서비스 영역" vertex="1">
+          <mxGeometry height="555" width="450" x="845" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF8F4;fillOpacity=70;strokeColor=#69A98B;strokeWidth=1.5;dashed=1;verticalAlign=top;align=left;spacingLeft=12;spacingTop=10;fontSize=15;fontStyle=1;fontColor=#237A45;" value="로그 수집 서비스 영역" vertex="1">
+          <mxGeometry height="555" width="460" x="1325" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#8E44AD;strokeWidth=2;fontSize=16;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;결제 서버&lt;/b&gt;&lt;br&gt;Payment Server&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;결제 요청 처리 / 결제 데이터 관리&lt;/font&gt;" vertex="1">
+          <mxGeometry height="110" width="300" x="920" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#A879BA;strokeWidth=1.5;fontSize=13;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;Application Runtime&lt;/b&gt;&lt;br&gt;Node.js&lt;br&gt;PM2 Process Manager" vertex="1">
+          <mxGeometry height="90" width="300" x="920" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-17" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#EDE7F6;strokeColor=#8E44AD;strokeWidth=2;fontSize=14;" value="&lt;b&gt;MySQL&lt;/b&gt;&lt;br&gt;결제 데이터베이스&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;결제 관련 데이터 저장 / 조회&lt;/font&gt;" vertex="1">
+          <mxGeometry height="115" width="190" x="975" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DDF3EC;strokeColor=#00897B;strokeWidth=2;fontSize=16;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;로그 서버&lt;/b&gt;&lt;br&gt;Log Server&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;게임 앱 / 게임 서버 로그 수집 및 분기 저장&lt;/font&gt;" vertex="1">
+          <mxGeometry height="110" width="300" x="1405" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#5BA995;strokeWidth=1.5;fontSize=13;align=center;verticalAlign=middle;spacing=6;" value="&lt;b&gt;Application Runtime&lt;/b&gt;&lt;br&gt;Node.js&lt;br&gt;PM2 Process Manager" vertex="1">
+          <mxGeometry height="90" width="300" x="1405" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-20" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#E8EAF6;strokeColor=#3949AB;strokeWidth=2;fontSize=14;" value="&lt;b&gt;MySQL&lt;/b&gt;&lt;br&gt;게임 서버 로그&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;Game Server Log Data&lt;/font&gt;" vertex="1">
+          <mxGeometry height="115" width="185" x="1360" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-21" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;size=15;fillColor=#E8F5E9;strokeColor=#2E7D32;strokeWidth=2;fontSize=14;" value="&lt;b&gt;MongoDB&lt;/b&gt;&lt;br&gt;게임 앱 로그&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;Game App Log Data&lt;/font&gt;" vertex="1">
+          <mxGeometry height="115" width="185" x="1585" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-22" edge="1" parent="1" source="M_IgQXvmTYxPlBRCXjT2-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#111827;strokeWidth=2.5;fontSize=13;labelBackgroundColor=#FFFFFF;" target="M_IgQXvmTYxPlBRCXjT2-10" value="게임 요청 / 응답">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="800" y="300" />
+              <mxPoint x="390" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-23" edge="1" parent="1" source="M_IgQXvmTYxPlBRCXjT2-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#D62828;strokeWidth=2.5;fontSize=13;labelBackgroundColor=#FFFFFF;" target="M_IgQXvmTYxPlBRCXjT2-15" value="결제 요청 / 결과 응답">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1020" y="325" />
+              <mxPoint x="1070" y="325" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-24" edge="1" parent="1" source="M_IgQXvmTYxPlBRCXjT2-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=block;endFill=1;strokeColor=#1769AA;strokeWidth=2.5;fontSize=13;labelBackgroundColor=#FFFFFF;" target="M_IgQXvmTYxPlBRCXjT2-18" value="게임 앱 로그 전송">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1260" y="300" />
+              <mxPoint x="1555" y="300" />
+              <mxPoint x="1555" y="480" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-25" edge="1" parent="1" source="M_IgQXvmTYxPlBRCXjT2-10" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=block;endFill=1;strokeColor=#1769AA;strokeWidth=2.5;fontSize=13;labelBackgroundColor=#FFFFFF;" target="M_IgQXvmTYxPlBRCXjT2-18" value="게임 서버 로그 전송">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="700" />
+              <mxPoint x="1280" y="700" />
+              <mxPoint x="1280" y="570" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-26" edge="1" parent="1" source="M_IgQXvmTYxPlBRCXjT2-15" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;strokeColor=#8E44AD;dashed=1;fontSize=11;" target="M_IgQXvmTYxPlBRCXjT2-16" value="실행 환경">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-27" edge="1" parent="1" source="M_IgQXvmTYxPlBRCXjT2-16" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#8E44AD;strokeWidth=2;fontSize=12;labelBackgroundColor=#FFFFFF;" target="M_IgQXvmTYxPlBRCXjT2-17" value="DB 저장 / 조회">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-28" edge="1" parent="1" source="M_IgQXvmTYxPlBRCXjT2-18" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=none;strokeColor=#00897B;dashed=1;fontSize=11;" target="M_IgQXvmTYxPlBRCXjT2-19" value="실행 환경">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-29" edge="1" parent="1" source="M_IgQXvmTYxPlBRCXjT2-19" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#3949AB;strokeWidth=2;fontSize=12;labelBackgroundColor=#FFFFFF;" target="M_IgQXvmTYxPlBRCXjT2-20" value="게임 서버 로그 저장">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1450" y="780" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-30" edge="1" parent="1" source="M_IgQXvmTYxPlBRCXjT2-19" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#2E7D32;strokeWidth=2;fontSize=12;labelBackgroundColor=#FFFFFF;" target="M_IgQXvmTYxPlBRCXjT2-21" value="게임 앱 로그 저장">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1660" y="780" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-31" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#94A3B8;fontSize=13;align=left;verticalAlign=middle;spacing=12;" value="&lt;b&gt;통신 흐름 범례&lt;/b&gt;&lt;br&gt;&lt;font color=&#39;#111827&#39;&gt;━&lt;/font&gt; 게임 앱 ↔ 게임 서버 (요청 / 응답)&lt;br&gt;&lt;font color=&#39;#D62828&#39;&gt;━&lt;/font&gt; 게임 앱 ↔ 결제 서버 (결제 요청 / 결과)&lt;br&gt;&lt;font color=&#39;#1769AA&#39;&gt;━&lt;/font&gt; 로그 전송 (앱 / 게임 서버 → 로그 서버)&lt;br&gt;&lt;font color=&#39;#3949AB&#39;&gt;━&lt;/font&gt; 게임 서버 로그 → MySQL&lt;br&gt;&lt;font color=&#39;#2E7D32&#39;&gt;━&lt;/font&gt; 게임 앱 로그 → MongoDB" vertex="1">
+          <mxGeometry height="170" width="650" x="70" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="M_IgQXvmTYxPlBRCXjT2-32" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontSize=13;align=left;verticalAlign=middle;spacing=12;" value="&lt;b&gt;구성 범위 및 확인 필요 사항&lt;/b&gt;&lt;br&gt;• 서버 OS, 인스턴스 사양, VPC / Subnet, 방화벽 / 보안 그룹, 고정 IP, 도메인, TLS, 포트 정보는 제공되지 않아 표현하지 않았습니다.&lt;br&gt;• 게임 서버의 내부 런타임 및 DB 구성은 미기재 상태로 두었습니다.&lt;br&gt;• 결제 서버와 로그 서버의 Node.js + PM2 및 각 DB 구성은 제공된 설명을 반영했습니다." vertex="1">
+          <mxGeometry height="105" width="1030" x="800" y="1090" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="vuvd5LRXMLvh_RTbrgjo" name="페이지-3">
+    <mxGraphModel dx="1896" dy="1333" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="CUknmml1si8ahGvr1ruV-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=25;fontStyle=1;fontColor=#1F2937;" value="게임 서비스 인프라 아키텍처 — 서버별 독립 네트워크" vertex="1">
+          <mxGeometry height="45" width="1000" x="500" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-2" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;fontColor=#64748B;" value="각 서버는 독립된 VPC / Subnet / ALB를 보유하며, 서비스 간 통신은 외부 네트워크 경유로 표현" vertex="1">
+          <mxGeometry height="30" width="1000" x="500" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;fillOpacity=80;strokeColor=#94A3B8;strokeWidth=1.5;dashed=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=10;fontSize=15;fontStyle=1;fontColor=#475569;" value="CLIENT / USER ENVIRONMENT" vertex="1">
+          <mxGeometry height="145" width="800" x="600" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-4" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#64748B;strokeColor=#475569;fontSize=14;" value="&lt;b&gt;사용자&lt;/b&gt;&lt;br&gt;Player" vertex="1">
+          <mxGeometry height="85" width="60" x="760" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1F5FE;strokeColor=#0288D1;strokeWidth=2;fontSize=16;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;게임 앱&lt;/b&gt;&lt;br&gt;Game Client&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;사용자 단말&lt;/font&gt;" vertex="1">
+          <mxGeometry height="85" width="230" x="965" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=2;fontSize=14;align=center;verticalAlign=middle;" value="&lt;b&gt;Internet&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="100" x="1260" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-7" edge="1" parent="1" source="CUknmml1si8ahGvr1ruV-4" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#64748B;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#FFFFFF;" target="CUknmml1si8ahGvr1ruV-5" value="앱 실행">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF8E1;fillOpacity=28;strokeColor=#E6A23C;strokeWidth=2;dashed=1;verticalAlign=top;align=left;spacingLeft=16;spacingTop=12;fontSize=18;fontStyle=1;fontColor=#9A6700;" value="AWS CLOUD — GAME SERVER" vertex="1">
+          <mxGeometry height="680" width="570" x="55" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFDF5;fillOpacity=55;strokeColor=#C58A27;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=14;spacingTop=12;fontSize=15;fontStyle=1;fontColor=#8A5A00;" value="독립 VPC — AWS Game VPC" vertex="1">
+          <mxGeometry height="560" width="510" x="85" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3D9;fillOpacity=65;strokeColor=#D6A64A;strokeWidth=1.5;dashed=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=10;fontSize=13;fontStyle=1;" value="Subnet 영역 (세부 분할 미기재)" vertex="1">
+          <mxGeometry height="420" width="440" x="120" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCE7C5;strokeColor=#D97706;strokeWidth=2;fontSize=14;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;ALB&lt;/b&gt;&lt;br&gt;Application Load Balancer&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;게임 서버 트래픽 분산 / 전달&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="270" x="205" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE8C2;strokeColor=#D97706;strokeWidth=2;fontSize=15;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;게임 서버&lt;/b&gt;&lt;br&gt;Game Server&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;게임 로직 처리 / 게임 앱 요청 처리&lt;/font&gt;" vertex="1">
+          <mxGeometry height="105" width="270" x="205" y="685" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#E6A23C;fontSize=12;align=center;verticalAlign=middle;spacing=8;" value="독립 구성: AWS VPC + Subnet + ALB&lt;br&gt;게임 서버 내부 런타임 / DB 정보는 미기재" vertex="1">
+          <mxGeometry height="45" width="440" x="120" y="825" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3EAF8;fillOpacity=28;strokeColor=#8E44AD;strokeWidth=2;dashed=1;verticalAlign=top;align=left;spacingLeft=16;spacingTop=12;fontSize=18;fontStyle=1;fontColor=#70428A;" value="NCP — PAYMENT SERVICE" vertex="1">
+          <mxGeometry height="680" width="570" x="700" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCF9FD;fillOpacity=55;strokeColor=#A879BA;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=14;spacingTop=12;fontSize=15;fontStyle=1;fontColor=#70428A;" value="독립 VPC — NCP Payment VPC" vertex="1">
+          <mxGeometry height="560" width="510" x="730" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5ECF8;fillOpacity=65;strokeColor=#B58AC8;strokeWidth=1.5;dashed=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=10;fontSize=13;fontStyle=1;" value="Subnet 영역 (세부 분할 미기재)" vertex="1">
+          <mxGeometry height="420" width="440" x="765" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#8E44AD;strokeWidth=2;fontSize=14;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;ALB&lt;/b&gt;&lt;br&gt;Application Load Balancer&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;결제 서버 트래픽 전달&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="270" x="850" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#8E44AD;strokeWidth=2;fontSize=15;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;결제 서버&lt;/b&gt;&lt;br&gt;Node.js + PM2&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;결제 요청 처리 / 결제 데이터 관리&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="270" x="850" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-19" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#EDE7F6;strokeColor=#8E44AD;strokeWidth=2;fontSize=13;" value="&lt;b&gt;MySQL&lt;/b&gt;&lt;br&gt;결제 데이터베이스&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;결제 관련 데이터 저장 / 조회&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="180" x="895" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCF9FD;strokeColor=#A879BA;fontSize=12;align=center;verticalAlign=middle;spacing=8;" value="독립 구성: NCP VPC + Subnet + ALB" vertex="1">
+          <mxGeometry height="45" width="440" x="765" y="915" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;fillOpacity=28;strokeColor=#2E9D59;strokeWidth=2;dashed=1;verticalAlign=top;align=left;spacingLeft=16;spacingTop=12;fontSize=18;fontStyle=1;fontColor=#237A45;" value="NCP — LOGGING SERVICE" vertex="1">
+          <mxGeometry height="680" width="570" x="1345" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FCF9;fillOpacity=55;strokeColor=#69A98B;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=14;spacingTop=12;fontSize=15;fontStyle=1;fontColor=#237A45;" value="독립 VPC — NCP Logging VPC" vertex="1">
+          <mxGeometry height="560" width="510" x="1375" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF6EF;fillOpacity=65;strokeColor=#69A98B;strokeWidth=1.5;dashed=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=10;fontSize=13;fontStyle=1;" value="Subnet 영역 (세부 분할 미기재)" vertex="1">
+          <mxGeometry height="420" width="440" x="1410" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DDF3EC;strokeColor=#00897B;strokeWidth=2;fontSize=14;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;ALB&lt;/b&gt;&lt;br&gt;Application Load Balancer&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;로그 서버 트래픽 전달&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="270" x="1495" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DDF3EC;strokeColor=#00897B;strokeWidth=2;fontSize=15;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;로그 서버&lt;/b&gt;&lt;br&gt;Node.js + PM2&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;게임 앱 / 게임 서버 로그 수집 및 분기 저장&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="270" x="1495" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-26" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#E8EAF6;strokeColor=#3949AB;strokeWidth=2;fontSize=12;" value="&lt;b&gt;MySQL&lt;/b&gt;&lt;br&gt;게임 서버 로그&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;Game Server Log Data&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="180" x="1440" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-27" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;size=15;fillColor=#E8F5E9;strokeColor=#2E7D32;strokeWidth=2;fontSize=12;" value="&lt;b&gt;MongoDB&lt;/b&gt;&lt;br&gt;게임 앱 로그&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;Game App Log Data&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="180" x="1650" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FCF9;strokeColor=#69A98B;fontSize=12;align=center;verticalAlign=middle;spacing=8;" value="독립 구성: NCP VPC + Subnet + ALB" vertex="1">
+          <mxGeometry height="45" width="440" x="1410" y="915" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-29" edge="1" parent="1" source="CUknmml1si8ahGvr1ruV-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#111827;strokeWidth=2.5;fontSize=13;labelBackgroundColor=#FFFFFF;" target="CUknmml1si8ahGvr1ruV-11" value="게임 요청 / 응답">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="800" y="285" />
+              <mxPoint x="340" y="285" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-30" edge="1" parent="1" source="CUknmml1si8ahGvr1ruV-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#D62828;strokeWidth=2.5;fontSize=13;labelBackgroundColor=#FFFFFF;" target="CUknmml1si8ahGvr1ruV-17" value="결제 요청 / 결과 응답">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1075" y="290" />
+              <mxPoint x="985" y="290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-31" edge="1" parent="1" source="CUknmml1si8ahGvr1ruV-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;startArrow=none;endArrow=block;endFill=1;strokeColor=#1769AA;strokeWidth=2.5;fontSize=13;labelBackgroundColor=#FFFFFF;" target="CUknmml1si8ahGvr1ruV-24" value="게임 앱 로그 전송">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1300" y="285" />
+              <mxPoint x="1630" y="285" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-32" edge="1" parent="1" source="CUknmml1si8ahGvr1ruV-12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;startArrow=none;endArrow=block;endFill=1;strokeColor=#1769AA;strokeWidth=2.5;fontSize=13;labelBackgroundColor=#FFFFFF;" target="CUknmml1si8ahGvr1ruV-24" value="게임 서버 로그 전송">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="1060" />
+              <mxPoint x="1630" y="1060" />
+              <mxPoint x="1630" y="625" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-33" edge="1" parent="1" source="CUknmml1si8ahGvr1ruV-11" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#D97706;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" target="CUknmml1si8ahGvr1ruV-12" value="요청 전달">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-34" edge="1" parent="1" source="CUknmml1si8ahGvr1ruV-17" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#8E44AD;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" target="CUknmml1si8ahGvr1ruV-18" value="요청 전달">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-35" edge="1" parent="1" source="CUknmml1si8ahGvr1ruV-18" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#8E44AD;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" target="CUknmml1si8ahGvr1ruV-19" value="결제 데이터 저장 / 조회">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-36" edge="1" parent="1" source="CUknmml1si8ahGvr1ruV-24" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#00897B;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" target="CUknmml1si8ahGvr1ruV-25" value="로그 요청 전달">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-37" edge="1" parent="1" source="CUknmml1si8ahGvr1ruV-25" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#3949AB;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" target="CUknmml1si8ahGvr1ruV-26" value="게임 서버 로그 저장">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1500" y="765" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-38" edge="1" parent="1" source="CUknmml1si8ahGvr1ruV-25" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#2E7D32;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" target="CUknmml1si8ahGvr1ruV-27" value="게임 앱 로그 저장">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1740" y="765" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#94A3B8;fontSize=13;align=left;verticalAlign=middle;spacing=12;" value="&lt;b&gt;통신 / 저장 흐름 범례&lt;/b&gt;&lt;br&gt;&lt;font color=&#39;#111827&#39;&gt;━&lt;/font&gt; 게임 앱 ↔ AWS 게임 서버 (요청 / 응답)&lt;br&gt;&lt;font color=&#39;#D62828&#39;&gt;━&lt;/font&gt; 게임 앱 ↔ NCP 결제 서버 (요청 / 결과)&lt;br&gt;&lt;font color=&#39;#1769AA&#39;&gt;━&lt;/font&gt; 로그 전송 (앱 / 게임 서버 → 로그 서버)&lt;br&gt;&lt;font color=&#39;#3949AB&#39;&gt;━&lt;/font&gt; 게임 서버 로그 → MySQL&lt;br&gt;&lt;font color=&#39;#2E7D32&#39;&gt;━&lt;/font&gt; 게임 앱 로그 → MongoDB" vertex="1">
+          <mxGeometry height="165" width="570" x="55" y="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="CUknmml1si8ahGvr1ruV-40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontSize=13;align=left;verticalAlign=middle;spacing=12;" value="&lt;b&gt;표현 기준 / 추가 확인 사항&lt;/b&gt;&lt;br&gt;• 게임 서버, 결제 서버, 로그 서버 각각 별도의 VPC / Subnet / ALB 영역으로 표현했습니다.&lt;br&gt;• Subnet의 개수, Public / Private 구분, CIDR, 라우팅, 보안 그룹 / ACG, 서버 포트는 제공되지 않아 상세화하지 않았습니다.&lt;br&gt;• 게임 서버 내부 런타임과 DB 구성은 미기재 상태입니다. 결제 / 로그 서버는 Node.js + PM2로 표현했습니다.&lt;br&gt;• 서로 다른 VPC 간 연결 방식(VPN, Peering, 공인망 등)은 확인되지 않아 특정 연결 방식을 가정하지 않았습니다." vertex="1">
+          <mxGeometry height="165" width="1215" x="700" y="1100" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ssqBd19O30mZMmWG2DBZ" name="페이지-4">
+    <mxGraphModel dx="1896" dy="1333" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=25;fontStyle=1;fontColor=#1F2937;" value="게임 서비스 인프라 아키텍처 — 서버별 독립 네트워크" vertex="1">
+          <mxGeometry height="45" width="1000" x="500" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-2" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;fontColor=#64748B;" value="각 서버는 독립된 VPC / Subnet / ALB를 보유하며, 서비스 간 통신은 외부 네트워크 경유로 표현" vertex="1">
+          <mxGeometry height="30" width="1000" x="500" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;fillOpacity=80;strokeColor=#94A3B8;strokeWidth=1.5;dashed=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=10;fontSize=15;fontStyle=1;fontColor=#475569;" value="CLIENT / USER ENVIRONMENT" vertex="1">
+          <mxGeometry height="145" width="800" x="600" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-4" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#64748B;strokeColor=#475569;fontSize=14;" value="&lt;b&gt;사용자&lt;/b&gt;&lt;br&gt;Player" vertex="1">
+          <mxGeometry height="85" width="60" x="760" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1F5FE;strokeColor=#0288D1;strokeWidth=2;fontSize=16;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;게임 앱&lt;/b&gt;&lt;br&gt;Game Client&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;사용자 단말&lt;/font&gt;" vertex="1">
+          <mxGeometry height="85" width="230" x="965" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=2;fontSize=14;align=center;verticalAlign=middle;" value="&lt;b&gt;Internet&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="100" x="1260" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-7" edge="1" parent="1" source="dyE9Z5L8WdSWUfOoREQE-4" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#64748B;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#FFFFFF;" target="dyE9Z5L8WdSWUfOoREQE-5" value="앱 실행">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF8E1;fillOpacity=28;strokeColor=#E6A23C;strokeWidth=2;dashed=1;verticalAlign=top;align=left;spacingLeft=16;spacingTop=12;fontSize=18;fontStyle=1;fontColor=#9A6700;" value="AWS CLOUD — GAME SERVER" vertex="1">
+          <mxGeometry height="680" width="570" x="55" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFDF5;fillOpacity=55;strokeColor=#C58A27;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=14;spacingTop=12;fontSize=15;fontStyle=1;fontColor=#8A5A00;" value="독립 VPC — AWS Game VPC" vertex="1">
+          <mxGeometry height="560" width="510" x="85" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3D9;fillOpacity=65;strokeColor=#D6A64A;strokeWidth=1.5;dashed=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=10;fontSize=13;fontStyle=1;" value="Subnet 영역 (세부 분할 미기재)" vertex="1">
+          <mxGeometry height="420" width="440" x="120" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCE7C5;strokeColor=#D97706;strokeWidth=2;fontSize=14;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;ALB&lt;/b&gt;&lt;br&gt;Application Load Balancer&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;게임 서버 트래픽 분산 / 전달&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="270" x="205" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE8C2;strokeColor=#D97706;strokeWidth=2;fontSize=15;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;게임 서버&lt;/b&gt;&lt;br&gt;Game Server&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;게임 로직 처리 / 게임 앱 요청 처리&lt;/font&gt;" vertex="1">
+          <mxGeometry height="105" width="270" x="205" y="685" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#E6A23C;fontSize=12;align=center;verticalAlign=middle;spacing=8;" value="독립 구성: AWS VPC + Subnet + ALB&lt;br&gt;게임 서버 내부 런타임 / DB 정보는 미기재" vertex="1">
+          <mxGeometry height="45" width="440" x="120" y="825" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3EAF8;fillOpacity=28;strokeColor=#8E44AD;strokeWidth=2;dashed=1;verticalAlign=top;align=left;spacingLeft=16;spacingTop=12;fontSize=18;fontStyle=1;fontColor=#70428A;" value="NCP — PAYMENT SERVICE" vertex="1">
+          <mxGeometry height="680" width="570" x="700" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCF9FD;fillOpacity=55;strokeColor=#A879BA;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=14;spacingTop=12;fontSize=15;fontStyle=1;fontColor=#70428A;" value="독립 VPC — NCP Payment VPC" vertex="1">
+          <mxGeometry height="560" width="510" x="730" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5ECF8;fillOpacity=65;strokeColor=#B58AC8;strokeWidth=1.5;dashed=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=10;fontSize=13;fontStyle=1;" value="Subnet 영역 (세부 분할 미기재)" vertex="1">
+          <mxGeometry height="420" width="440" x="765" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#8E44AD;strokeWidth=2;fontSize=14;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;ALB&lt;/b&gt;&lt;br&gt;Application Load Balancer&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;결제 서버 트래픽 전달&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="270" x="850" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#8E44AD;strokeWidth=2;fontSize=15;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;결제 서버&lt;/b&gt;&lt;br&gt;Node.js + PM2&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;결제 요청 처리 / 결제 데이터 관리&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="270" x="850" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-19" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#EDE7F6;strokeColor=#8E44AD;strokeWidth=2;fontSize=13;" value="&lt;b&gt;MySQL&lt;/b&gt;&lt;br&gt;결제 데이터베이스&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;결제 관련 데이터 저장 / 조회&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="180" x="895" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCF9FD;strokeColor=#A879BA;fontSize=12;align=center;verticalAlign=middle;spacing=8;" value="독립 구성: NCP VPC + Subnet + ALB" vertex="1">
+          <mxGeometry height="45" width="440" x="765" y="915" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;fillOpacity=28;strokeColor=#2E9D59;strokeWidth=2;dashed=1;verticalAlign=top;align=left;spacingLeft=16;spacingTop=12;fontSize=18;fontStyle=1;fontColor=#237A45;" value="NCP — LOGGING SERVICE" vertex="1">
+          <mxGeometry height="680" width="570" x="1345" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FCF9;fillOpacity=55;strokeColor=#69A98B;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=14;spacingTop=12;fontSize=15;fontStyle=1;fontColor=#237A45;" value="독립 VPC — NCP Logging VPC" vertex="1">
+          <mxGeometry height="560" width="510" x="1375" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF6EF;fillOpacity=65;strokeColor=#69A98B;strokeWidth=1.5;dashed=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=10;fontSize=13;fontStyle=1;" value="Subnet 영역 (세부 분할 미기재)" vertex="1">
+          <mxGeometry height="420" width="440" x="1410" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DDF3EC;strokeColor=#00897B;strokeWidth=2;fontSize=14;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;ALB&lt;/b&gt;&lt;br&gt;Application Load Balancer&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;로그 서버 트래픽 전달&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="270" x="1495" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DDF3EC;strokeColor=#00897B;strokeWidth=2;fontSize=15;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;로그 서버&lt;/b&gt;&lt;br&gt;Node.js + PM2&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;게임 앱 / 게임 서버 로그 수집 및 분기 저장&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="270" x="1495" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-26" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#E8EAF6;strokeColor=#3949AB;strokeWidth=2;fontSize=12;" value="&lt;b&gt;MySQL&lt;/b&gt;&lt;br&gt;게임 서버 로그&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;Game Server Log Data&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="180" x="1440" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-27" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;size=15;fillColor=#E8F5E9;strokeColor=#2E7D32;strokeWidth=2;fontSize=12;" value="&lt;b&gt;MongoDB&lt;/b&gt;&lt;br&gt;게임 앱 로그&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;Game App Log Data&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="180" x="1650" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FCF9;strokeColor=#69A98B;fontSize=12;align=center;verticalAlign=middle;spacing=8;" value="독립 구성: NCP VPC + Subnet + ALB" vertex="1">
+          <mxGeometry height="45" width="440" x="1410" y="915" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-29" edge="1" parent="1" source="dyE9Z5L8WdSWUfOoREQE-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#111827;strokeWidth=2.5;fontSize=13;labelBackgroundColor=#FFFFFF;" target="dyE9Z5L8WdSWUfOoREQE-11" value="게임 서버 URL 접속 → ALB → 게임 서버&lt;br&gt;요청 / 응답">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="800" y="285" />
+              <mxPoint x="340" y="285" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-30" edge="1" parent="1" source="dyE9Z5L8WdSWUfOoREQE-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#D62828;strokeWidth=2.5;fontSize=13;labelBackgroundColor=#FFFFFF;" target="dyE9Z5L8WdSWUfOoREQE-17" value="결제 서버 URL 접속 → ALB&lt;br&gt;결제 요청 / 결과 응답">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1075" y="290" />
+              <mxPoint x="985" y="290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-31" edge="1" parent="1" source="dyE9Z5L8WdSWUfOoREQE-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;startArrow=none;endArrow=block;endFill=1;strokeColor=#1769AA;strokeWidth=2.5;fontSize=13;labelBackgroundColor=#FFFFFF;" target="dyE9Z5L8WdSWUfOoREQE-24" value="로그 서버 URL 접속 → ALB&lt;br&gt;게임 앱 로그 전송">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1300" y="285" />
+              <mxPoint x="1630" y="285" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-32" edge="1" parent="1" source="dyE9Z5L8WdSWUfOoREQE-12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;startArrow=none;endArrow=block;endFill=1;strokeColor=#1769AA;strokeWidth=2.5;fontSize=13;labelBackgroundColor=#FFFFFF;" target="dyE9Z5L8WdSWUfOoREQE-24" value="로그 서버 URL 접속 → ALB&lt;br&gt;게임 서버 로그 전송">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="1060" />
+              <mxPoint x="1630" y="1060" />
+              <mxPoint x="1630" y="625" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-33" edge="1" parent="1" source="dyE9Z5L8WdSWUfOoREQE-11" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#D97706;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" target="dyE9Z5L8WdSWUfOoREQE-12" value="요청 전달">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-34" edge="1" parent="1" source="dyE9Z5L8WdSWUfOoREQE-17" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#8E44AD;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" target="dyE9Z5L8WdSWUfOoREQE-18" value="요청 전달">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-35" edge="1" parent="1" source="dyE9Z5L8WdSWUfOoREQE-18" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#8E44AD;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" target="dyE9Z5L8WdSWUfOoREQE-19" value="결제 데이터 저장 / 조회">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-36" edge="1" parent="1" source="dyE9Z5L8WdSWUfOoREQE-24" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#00897B;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" target="dyE9Z5L8WdSWUfOoREQE-25" value="로그 요청 전달">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-37" edge="1" parent="1" source="dyE9Z5L8WdSWUfOoREQE-25" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#3949AB;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" target="dyE9Z5L8WdSWUfOoREQE-26" value="게임 서버 로그 저장">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1500" y="765" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-38" edge="1" parent="1" source="dyE9Z5L8WdSWUfOoREQE-25" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#2E7D32;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" target="dyE9Z5L8WdSWUfOoREQE-27" value="게임 앱 로그 저장">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1740" y="765" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#94A3B8;fontSize=13;align=left;verticalAlign=middle;spacing=12;" value="&lt;b&gt;통신 / 저장 흐름 범례&lt;/b&gt;&lt;br&gt;&lt;font color=&#39;#111827&#39;&gt;━&lt;/font&gt; 게임 앱 ↔ AWS 게임 서버 (요청 / 응답)&lt;br&gt;&lt;font color=&#39;#D62828&#39;&gt;━&lt;/font&gt; 게임 앱 ↔ NCP 결제 서버 (요청 / 결과)&lt;br&gt;&lt;font color=&#39;#1769AA&#39;&gt;━&lt;/font&gt; 로그 전송 (앱 / 게임 서버 → 로그 서버)&lt;br&gt;&lt;font color=&#39;#3949AB&#39;&gt;━&lt;/font&gt; 게임 서버 로그 → MySQL&lt;br&gt;&lt;font color=&#39;#2E7D32&#39;&gt;━&lt;/font&gt; 게임 앱 로그 → MongoDB" vertex="1">
+          <mxGeometry height="165" width="570" x="55" y="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontSize=13;align=left;verticalAlign=middle;spacing=12;" value="&lt;b&gt;표현 기준 / 추가 확인 사항&lt;/b&gt;&lt;br&gt;• 게임 앱과 각 서버는 서버별 URL(도메인 / ALB 주소)을 통해 해당 ALB로 접속하는 흐름으로 표현했습니다.&lt;br&gt;• 게임 서버도 로그 서버 URL을 호출해 로그를 전달하며, 로그 서버 ALB를 통해 로그 서버에 도달합니다.&lt;br&gt;• 각 서버는 별도의 VPC / Subnet / ALB를 보유하는 것으로 표현했습니다.&lt;br&gt;• 실제 URL, DNS 구성, HTTP / HTTPS, Listener 포트, Subnet 개수 및 Public / Private 구분은 미제공 정보입니다.&lt;br&gt;• 서로 다른 VPC 간 통신의 실제 경로(공인 인터넷, VPN, Peering 등)는 URL 사용만으로 확정할 수 없어 특정 방식으로 표시하지 않았습니다." vertex="1">
+          <mxGeometry height="165" width="1215" x="700" y="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="dyE9Z5L8WdSWUfOoREQE-41" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#3B82F6;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;접속 방식&lt;/b&gt;&lt;br&gt;서비스별 URL / DNS 주소 호출&lt;br&gt;→ 해당 서비스의 ALB Listener 진입" vertex="1">
+          <mxGeometry height="45" width="800" x="600" y="275" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="PmLEDrw9TKrAm5p46sqt" name="페이지-5">
+    <mxGraphModel dx="1896" dy="1333" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="kXfC4rCJz--GqILDMUBc-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=25;fontStyle=1;fontColor=#1F2937;" value="게임 서비스 인프라 아키텍처 — 서버별 독립 네트워크" vertex="1">
+          <mxGeometry height="45" width="1000" x="500" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-2" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;fontColor=#64748B;" value="각 서버는 독립된 VPC / Subnet / ALB를 보유하며, 서비스 간 통신은 외부 네트워크 경유로 표현" vertex="1">
+          <mxGeometry height="30" width="1000" x="500" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;fillOpacity=80;strokeColor=#94A3B8;strokeWidth=1.5;dashed=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=10;fontSize=15;fontStyle=1;fontColor=#475569;" value="CLIENT / USER ENVIRONMENT" vertex="1">
+          <mxGeometry height="145" width="800" x="600" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-4" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#64748B;strokeColor=#475569;fontSize=14;" value="&lt;b&gt;사용자&lt;/b&gt;&lt;br&gt;Player" vertex="1">
+          <mxGeometry height="85" width="60" x="760" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1F5FE;strokeColor=#0288D1;strokeWidth=2;fontSize=16;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;게임 앱&lt;/b&gt;&lt;br&gt;Game Client&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;사용자 단말&lt;/font&gt;" vertex="1">
+          <mxGeometry height="85" width="230" x="965" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#64748B;strokeWidth=2;fontSize=14;align=center;verticalAlign=middle;" value="&lt;b&gt;Internet&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="100" x="1260" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-7" edge="1" parent="1" source="kXfC4rCJz--GqILDMUBc-4" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#64748B;strokeWidth=1.5;fontSize=12;labelBackgroundColor=#FFFFFF;" target="kXfC4rCJz--GqILDMUBc-5" value="앱 실행">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF8E1;fillOpacity=28;strokeColor=#E6A23C;strokeWidth=2;dashed=1;verticalAlign=top;align=left;spacingLeft=16;spacingTop=12;fontSize=18;fontStyle=1;fontColor=#9A6700;" value="AWS CLOUD — GAME SERVER" vertex="1">
+          <mxGeometry height="680" width="570" x="55" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFDF5;fillOpacity=55;strokeColor=#C58A27;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=14;spacingTop=12;fontSize=15;fontStyle=1;fontColor=#8A5A00;" value="독립 VPC — AWS Game VPC" vertex="1">
+          <mxGeometry height="560" width="510" x="85" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3D9;fillOpacity=65;strokeColor=#D6A64A;strokeWidth=1.5;dashed=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=10;fontSize=13;fontStyle=1;" value="Subnet 영역 (세부 분할 미기재)" vertex="1">
+          <mxGeometry height="420" width="440" x="120" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCE7C5;strokeColor=#D97706;strokeWidth=2;fontSize=14;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;ALB&lt;/b&gt;&lt;br&gt;Application Load Balancer&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;게임 서버 트래픽 분산 / 전달&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="270" x="205" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE8C2;strokeColor=#D97706;strokeWidth=2;fontSize=15;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;게임 서버&lt;/b&gt;&lt;br&gt;Game Server&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;게임 로직 처리 / 게임 앱 요청 처리&lt;/font&gt;" vertex="1">
+          <mxGeometry height="105" width="270" x="205" y="685" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#E6A23C;fontSize=12;align=center;verticalAlign=middle;spacing=8;" value="독립 구성: AWS VPC + Subnet + ALB&lt;br&gt;게임 서버 내부 런타임 / DB 정보는 미기재" vertex="1">
+          <mxGeometry height="45" width="440" x="120" y="825" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3EAF8;fillOpacity=28;strokeColor=#8E44AD;strokeWidth=2;dashed=1;verticalAlign=top;align=left;spacingLeft=16;spacingTop=12;fontSize=18;fontStyle=1;fontColor=#70428A;" value="NCP — PAYMENT SERVICE" vertex="1">
+          <mxGeometry height="680" width="570" x="700" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCF9FD;fillOpacity=55;strokeColor=#A879BA;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=14;spacingTop=12;fontSize=15;fontStyle=1;fontColor=#70428A;" value="독립 VPC — NCP Payment VPC" vertex="1">
+          <mxGeometry height="560" width="510" x="730" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5ECF8;fillOpacity=65;strokeColor=#B58AC8;strokeWidth=1.5;dashed=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=10;fontSize=13;fontStyle=1;" value="Subnet 영역 (세부 분할 미기재)" vertex="1">
+          <mxGeometry height="420" width="440" x="765" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#8E44AD;strokeWidth=2;fontSize=14;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;ALB&lt;/b&gt;&lt;br&gt;Application Load Balancer&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;결제 서버 트래픽 전달&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="270" x="850" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#8E44AD;strokeWidth=2;fontSize=15;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;결제 서버&lt;/b&gt;&lt;br&gt;Node.js + PM2&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;결제 요청 처리 / 결제 데이터 관리&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="270" x="850" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-19" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#EDE7F6;strokeColor=#8E44AD;strokeWidth=2;fontSize=13;" value="&lt;b&gt;MySQL&lt;/b&gt;&lt;br&gt;결제 데이터베이스&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;결제 관련 데이터 저장 / 조회&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="180" x="895" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCF9FD;strokeColor=#A879BA;fontSize=12;align=center;verticalAlign=middle;spacing=8;" value="독립 구성: NCP VPC + Subnet + ALB" vertex="1">
+          <mxGeometry height="45" width="440" x="765" y="915" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;fillOpacity=28;strokeColor=#2E9D59;strokeWidth=2;dashed=1;verticalAlign=top;align=left;spacingLeft=16;spacingTop=12;fontSize=18;fontStyle=1;fontColor=#237A45;" value="NCP — LOGGING SERVICE" vertex="1">
+          <mxGeometry height="680" width="570" x="1345" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FCF9;fillOpacity=55;strokeColor=#69A98B;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=14;spacingTop=12;fontSize=15;fontStyle=1;fontColor=#237A45;" value="독립 VPC — NCP Logging VPC" vertex="1">
+          <mxGeometry height="560" width="510" x="1375" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF6EF;fillOpacity=65;strokeColor=#69A98B;strokeWidth=1.5;dashed=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=10;fontSize=13;fontStyle=1;" value="Subnet 영역 (세부 분할 미기재)" vertex="1">
+          <mxGeometry height="420" width="440" x="1410" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DDF3EC;strokeColor=#00897B;strokeWidth=2;fontSize=14;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;ALB&lt;/b&gt;&lt;br&gt;Application Load Balancer&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;로그 서버 트래픽 전달&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="270" x="1495" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DDF3EC;strokeColor=#00897B;strokeWidth=2;fontSize=15;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;로그 서버&lt;/b&gt;&lt;br&gt;Node.js + PM2&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;게임 앱 / 게임 서버 로그 수집 및 분기 저장&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="270" x="1495" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-26" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#E8EAF6;strokeColor=#3949AB;strokeWidth=2;fontSize=12;" value="&lt;b&gt;MySQL&lt;/b&gt;&lt;br&gt;게임 서버 로그&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;Game Server Log Data&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="180" x="1440" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-27" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;size=15;fillColor=#E8F5E9;strokeColor=#2E7D32;strokeWidth=2;fontSize=12;" value="&lt;b&gt;MongoDB&lt;/b&gt;&lt;br&gt;게임 앱 로그&lt;br&gt;&lt;font color=&#39;#475569&#39;&gt;Game App Log Data&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="180" x="1650" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FCF9;strokeColor=#69A98B;fontSize=12;align=center;verticalAlign=middle;spacing=8;" value="독립 구성: NCP VPC + Subnet + ALB" vertex="1">
+          <mxGeometry height="45" width="440" x="1410" y="915" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-29" edge="1" parent="1" source="kXfC4rCJz--GqILDMUBc-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#111827;strokeWidth=2.5;fontSize=13;labelBackgroundColor=#FFFFFF;" target="kXfC4rCJz--GqILDMUBc-11" value="게임 서버 URL 접속 → ALB → 게임 서버&lt;br&gt;요청 / 응답">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="800" y="285" />
+              <mxPoint x="340" y="285" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-30" edge="1" parent="1" source="kXfC4rCJz--GqILDMUBc-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#D62828;strokeWidth=2.5;fontSize=13;labelBackgroundColor=#FFFFFF;" target="kXfC4rCJz--GqILDMUBc-17" value="결제 서버 URL 접속 → ALB&lt;br&gt;결제 요청 / 결과 응답">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1075" y="290" />
+              <mxPoint x="985" y="290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-31" edge="1" parent="1" source="kXfC4rCJz--GqILDMUBc-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;startArrow=none;endArrow=block;endFill=1;strokeColor=#1769AA;strokeWidth=2.5;fontSize=13;labelBackgroundColor=#FFFFFF;" target="kXfC4rCJz--GqILDMUBc-24" value="로그 서버 URL 접속 → ALB&lt;br&gt;게임 앱 로그 전송">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1300" y="285" />
+              <mxPoint x="1630" y="285" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-32" edge="1" parent="1" source="kXfC4rCJz--GqILDMUBc-12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;startArrow=none;endArrow=block;endFill=1;strokeColor=#1769AA;strokeWidth=2.5;fontSize=13;labelBackgroundColor=#FFFFFF;" target="kXfC4rCJz--GqILDMUBc-24" value="로그 서버 URL 접속 → ALB&lt;br&gt;게임 서버 로그 전송">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="1060" />
+              <mxPoint x="1630" y="1060" />
+              <mxPoint x="1630" y="625" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-33" edge="1" parent="1" source="kXfC4rCJz--GqILDMUBc-11" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#D97706;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" target="kXfC4rCJz--GqILDMUBc-12" value="요청 전달">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-34" edge="1" parent="1" source="kXfC4rCJz--GqILDMUBc-17" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#8E44AD;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" target="kXfC4rCJz--GqILDMUBc-18" value="요청 전달">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-35" edge="1" parent="1" source="kXfC4rCJz--GqILDMUBc-18" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#8E44AD;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" target="kXfC4rCJz--GqILDMUBc-19" value="결제 데이터 저장 / 조회">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-36" edge="1" parent="1" source="kXfC4rCJz--GqILDMUBc-24" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#00897B;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" target="kXfC4rCJz--GqILDMUBc-25" value="로그 요청 전달">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-37" edge="1" parent="1" source="kXfC4rCJz--GqILDMUBc-25" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#3949AB;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" target="kXfC4rCJz--GqILDMUBc-26" value="게임 서버 로그 저장">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1500" y="765" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-38" edge="1" parent="1" source="kXfC4rCJz--GqILDMUBc-25" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#2E7D32;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" target="kXfC4rCJz--GqILDMUBc-27" value="게임 앱 로그 저장">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1740" y="765" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#94A3B8;fontSize=13;align=left;verticalAlign=middle;spacing=12;" value="&lt;b&gt;통신 / 저장 흐름 범례&lt;/b&gt;&lt;br&gt;&lt;font color=&#39;#111827&#39;&gt;━&lt;/font&gt; 게임 앱 ↔ AWS 게임 서버 (요청 / 응답)&lt;br&gt;&lt;font color=&#39;#D62828&#39;&gt;━&lt;/font&gt; 게임 앱 ↔ NCP 결제 서버 (요청 / 결과)&lt;br&gt;&lt;font color=&#39;#1769AA&#39;&gt;━&lt;/font&gt; 로그 전송 (앱 / 게임 서버 → 로그 서버)&lt;br&gt;&lt;font color=&#39;#3949AB&#39;&gt;━&lt;/font&gt; 게임 서버 로그 → MySQL&lt;br&gt;&lt;font color=&#39;#2E7D32&#39;&gt;━&lt;/font&gt; 게임 앱 로그 → MongoDB" vertex="1">
+          <mxGeometry height="165" width="570" x="55" y="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontSize=13;align=left;verticalAlign=middle;spacing=12;" value="&amp;lt;b&amp;gt;표현 기준 / 추가 확인 사항&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;• 게임 / 결제 / 로그 / Auth 서버는 각자 독립된 VPC / Subnet / ALB를 갖는 구조로 표현했습니다.&amp;lt;br&amp;gt;• 앱은 각 서버별 URL을 통해 해당 ALB로 접속하며, 게임 서버도 로그 서버 URL로 로그를 전송합니다.&amp;lt;br&amp;gt;• Auth 서버는 NCP 환경이며 Node.js + PM2, 로그인 인증 및 계정 관리 역할로 반영했습니다.&amp;lt;br&amp;gt;• Auth DB의 DBMS 종류와 Dashboard 서버의 배치 / 네트워크 구성은 미기재 상태입니다.&amp;lt;br&amp;gt;• Dashboard는 Auth DB, 결제 MySQL, 로그 MySQL 및 MongoDB를 모니터링하는 것으로 표현했습니다." vertex="1">
+          <mxGeometry height="165" width="1215" x="700" y="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-41" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#3B82F6;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;spacing=8;" value="&lt;b&gt;접속 방식&lt;/b&gt;&lt;br&gt;서비스별 URL / DNS 주소 호출&lt;br&gt;→ 해당 서비스의 ALB Listener 진입" vertex="1">
+          <mxGeometry height="45" width="800" x="600" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-42" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF2FB;fillOpacity=28;strokeColor=#3976B8;strokeWidth=2;dashed=1;verticalAlign=top;align=left;spacingLeft=16;spacingTop=12;fontSize=18;fontStyle=1;fontColor=#245A91;" value="NCP — AUTH SERVICE" vertex="1">
+          <mxGeometry height="680" width="570" x="1940" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-43" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FBFF;fillOpacity=55;strokeColor=#6F9BC8;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=14;spacingTop=12;fontSize=15;fontStyle=1;fontColor=#245A91;" value="독립 VPC — NCP Auth VPC" vertex="1">
+          <mxGeometry height="560" width="510" x="1970" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-44" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF2FB;fillOpacity=65;strokeColor=#6F9BC8;strokeWidth=1.5;dashed=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=10;fontSize=13;fontStyle=1;" value="Subnet 영역 (세부 분할 미기재)" vertex="1">
+          <mxGeometry height="420" width="440" x="2005" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-45" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCEBFA;strokeColor=#3976B8;strokeWidth=2;fontSize=14;align=center;verticalAlign=middle;spacing=8;" value="&amp;lt;b&amp;gt;ALB&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;Application Load Balancer&amp;lt;br&amp;gt;&amp;lt;font color=&#39;#475569&#39;&amp;gt;인증 서버 트래픽 전달&amp;lt;/font&amp;gt;" vertex="1">
+          <mxGeometry height="90" width="270" x="2090" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-46" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCEBFA;strokeColor=#3976B8;strokeWidth=2;fontSize=15;align=center;verticalAlign=middle;spacing=8;" value="&amp;lt;b&amp;gt;Auth 서버&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;Node.js + PM2&amp;lt;br&amp;gt;&amp;lt;font color=&#39;#475569&#39;&amp;gt;로그인 인증 / 계정 관리&amp;lt;/font&amp;gt;" vertex="1">
+          <mxGeometry height="95" width="270" x="2090" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-47" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#E7F0FA;strokeColor=#3976B8;strokeWidth=2;fontSize=12;" value="&amp;lt;b&amp;gt;Auth DB&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;인증 / 계정 데이터&amp;lt;br&amp;gt;&amp;lt;font color=&#39;#475569&#39;&amp;gt;DBMS 종류 미기재&amp;lt;/font&amp;gt;" vertex="1">
+          <mxGeometry height="95" width="180" x="2135" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-48" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FBFF;strokeColor=#6F9BC8;fontSize=12;align=center;verticalAlign=middle;spacing=8;" value="독립 구성: NCP VPC + Subnet + ALB" vertex="1">
+          <mxGeometry height="45" width="440" x="2005" y="915" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-49" edge="1" parent="1" source="kXfC4rCJz--GqILDMUBc-5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;strokeColor=#3976B8;strokeWidth=2.5;fontSize=13;labelBackgroundColor=#FFFFFF;" target="kXfC4rCJz--GqILDMUBc-45" value="Auth URL 접속 → ALB&lt;br&gt;로그인 / 인증 / 계정 요청·응답">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1320" y="280" />
+              <mxPoint x="2225" y="280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-50" edge="1" parent="1" source="kXfC4rCJz--GqILDMUBc-45" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#3976B8;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" target="kXfC4rCJz--GqILDMUBc-46" value="요청 전달">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-51" edge="1" parent="1" source="kXfC4rCJz--GqILDMUBc-46" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;strokeColor=#3976B8;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" target="kXfC4rCJz--GqILDMUBc-47" value="계정 / 인증 데이터 저장·조회">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-52" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F5F9;fillOpacity=75;strokeColor=#64748B;strokeWidth=2;dashed=1;verticalAlign=top;align=left;spacingLeft=16;spacingTop=10;fontSize=16;fontStyle=1;fontColor=#334155;" value="DATABASE MONITORING — DASHBOARD" vertex="1">
+          <mxGeometry height="180" width="1810" x="700" y="1090" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-53" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E2E8F0;strokeColor=#475569;strokeWidth=2;fontSize=15;align=center;verticalAlign=middle;spacing=10;" value="&amp;lt;b&amp;gt;Dashboard 서버&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;DB 모니터링 / 상태 시각화&amp;lt;br&amp;gt;&amp;lt;font color=&#39;#475569&#39;&amp;gt;Auth DB · Payment MySQL · Log MySQL · Log MongoDB 모니터링&amp;lt;/font&amp;gt;" vertex="1">
+          <mxGeometry height="95" width="650" x="1280" y="1135" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-54" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontColor=#475569;" value="Dashboard 서버의 클라우드 위치, VPC / Subnet / ALB 및 모니터링 방식은 미기재" vertex="1">
+          <mxGeometry height="25" width="1400" x="900" y="1230" as="geometry" />
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-55" edge="1" parent="1" source="kXfC4rCJz--GqILDMUBc-47" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;dashed=1;strokeColor=#64748B;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" target="kXfC4rCJz--GqILDMUBc-53" value="DB 상태 / 지표 수집">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2350" y="1035" />
+              <mxPoint x="1900" y="1035" />
+              <mxPoint x="1900" y="1180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-56" edge="1" parent="1" source="kXfC4rCJz--GqILDMUBc-19" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;dashed=1;strokeColor=#64748B;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" target="kXfC4rCJz--GqILDMUBc-53" value="DB 상태 / 지표 수집">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="985" y="1035" />
+              <mxPoint x="985" y="1180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-57" edge="1" parent="1" source="kXfC4rCJz--GqILDMUBc-26" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;dashed=1;strokeColor=#64748B;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" target="kXfC4rCJz--GqILDMUBc-53" value="DB 상태 / 지표 수집">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1530" y="1035" />
+              <mxPoint x="1530" y="1120" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kXfC4rCJz--GqILDMUBc-58" edge="1" parent="1" source="kXfC4rCJz--GqILDMUBc-27" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;dashed=1;strokeColor=#64748B;strokeWidth=2;fontSize=11;labelBackgroundColor=#FFFFFF;" target="kXfC4rCJz--GqILDMUBc-53" value="DB 상태 / 지표 수집">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1740" y="1035" />
+              <mxPoint x="1740" y="1120" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="7hpXyA4tg_AQvQWuLmWM" name="페이지-7">
+    <mxGraphModel dx="910" dy="640" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BDBDBD;verticalAlign=top;align=left;spacingLeft=10;spacingTop=6;fontSize=12;" value="&lt;b&gt;Traffic Legend&lt;/b&gt;" vertex="1">
+          <mxGeometry height="110" width="380" x="1480" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-2" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="10" width="10" x="1500" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-3" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" value="User / Game App Traffic (HTTPS URL -&gt; ALB)" vertex="1">
+          <mxGeometry height="22" width="260" x="1580" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-4" edge="1" parent="1" source="WkAk4TYfgcgTDfxQpoMT-2" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#212121;strokeWidth=2;" target="WkAk4TYfgcgTDfxQpoMT-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-5" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="10" width="10" x="1500" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-6" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" value="Admin / Monitoring Traffic" vertex="1">
+          <mxGeometry height="22" width="260" x="1580" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-7" edge="1" parent="1" source="WkAk4TYfgcgTDfxQpoMT-5" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#D32F2F;strokeWidth=2;" target="WkAk4TYfgcgTDfxQpoMT-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-8" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="10" width="10" x="1500" y="114" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-9" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" value="Log &amp; Internal DB Read Traffic" vertex="1">
+          <mxGeometry height="22" width="260" x="1580" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-10" edge="1" parent="1" source="WkAk4TYfgcgTDfxQpoMT-8" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#1976D2;strokeWidth=2;dashed=1;" target="WkAk4TYfgcgTDfxQpoMT-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-11" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;" value="Admin / Operator" vertex="1">
+          <mxGeometry height="70" width="40" x="240" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;fontStyle=1;fontSize=12;shadow=1;" value="Game App (Client)&lt;br&gt;&lt;font style=&#39;font-weight:normal;font-size:10px;&#39;&gt;Mobile / PC&lt;/font&gt;" vertex="1">
+          <mxGeometry height="65" width="180" x="740" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#232F3E;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontStyle=1;fontSize=14;fontColor=#232F3E;" value="AWS Cloud (Region)" vertex="1">
+          <mxGeometry height="860" width="450" x="40" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=10;spacingTop=6;fontStyle=1;fontSize=12;fontColor=#2E7D32;" value="VPC - Game Server (Independent)" vertex="1">
+          <mxGeometry height="790" width="400" x="65" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#81C784;strokeWidth=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=4;fontStyle=1;fontSize=11;fontColor=#2E7D32;" value="Public Subnet" vertex="1">
+          <mxGeometry height="150" width="350" x="90" y="305" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#EF6C00;strokeWidth=2;fontStyle=1;fontSize=11;fontColor=#E65100;" value="ALB (Game Server)&lt;br&gt;&lt;font style=&#39;font-weight:normal;font-size:10px;&#39;&gt;URL: https://game.example.com&lt;/font&gt;" vertex="1">
+          <mxGeometry height="75" width="250" x="140" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#64B5F6;strokeWidth=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=4;fontStyle=1;fontSize=11;fontColor=#1565C0;" value="Private Subnet" vertex="1">
+          <mxGeometry height="540" width="350" x="90" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#37474F;strokeWidth=2;fontStyle=1;fontSize=11;fontColor=#263238;shadow=1;" value="Game Server&lt;br&gt;&lt;font style=&#39;font-weight:normal;font-size:10px;&#39;&gt;AWS EC2 / Auto Scaling&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="220" x="155" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#03C75A;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontStyle=1;fontSize=14;fontColor=#009A3E;" value="Naver Cloud Platform (NCP Region)" vertex="1">
+          <mxGeometry height="860" width="1340" x="530" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=10;spacingTop=6;fontStyle=1;fontSize=12;fontColor=#2E7D32;" value="VPC - Auth Server (Independent)" vertex="1">
+          <mxGeometry height="420" width="410" x="555" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#81C784;strokeWidth=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=4;fontStyle=1;fontSize=11;fontColor=#2E7D32;" value="Public Subnet" vertex="1">
+          <mxGeometry height="120" width="370" x="575" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#EF6C00;strokeWidth=2;fontStyle=1;fontSize=11;fontColor=#E65100;" value="ALB (Auth Server)&lt;br&gt;&lt;font style=&#39;font-weight:normal;font-size:10px;&#39;&gt;URL: https://auth.example.com&lt;/font&gt;" vertex="1">
+          <mxGeometry height="65" width="250" x="635" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#64B5F6;strokeWidth=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=4;fontStyle=1;fontSize=11;fontColor=#1565C0;" value="Private Subnet" vertex="1">
+          <mxGeometry height="225" width="370" x="575" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#37474F;strokeWidth=2;fontStyle=1;fontSize=11;fontColor=#263238;shadow=1;" value="Auth Server&lt;br&gt;&lt;font style=&#39;font-weight:normal;font-size:10px;&#39;&gt;Node.js + PM2&lt;br&gt;(로그인 인증 / 계정 관리)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="165" x="595" y="495" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-25" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=12;fillColor=#E1F5FE;strokeColor=#0277BD;strokeWidth=2;fontStyle=1;fontSize=11;fontColor=#01579B;" value="Auth DB&lt;br&gt;&lt;font style=&#39;font-weight:normal;font-size:10px;&#39;&gt;MySQL&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="105" x="815" y="495" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=10;spacingTop=6;fontStyle=1;fontSize=12;fontColor=#2E7D32;" value="VPC - Payment Server (Independent)" vertex="1">
+          <mxGeometry height="420" width="410" x="995" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#81C784;strokeWidth=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=4;fontStyle=1;fontSize=11;fontColor=#2E7D32;" value="Public Subnet" vertex="1">
+          <mxGeometry height="120" width="370" x="1015" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#EF6C00;strokeWidth=2;fontStyle=1;fontSize=11;fontColor=#E65100;" value="ALB (Payment Server)&lt;br&gt;&lt;font style=&#39;font-weight:normal;font-size:10px;&#39;&gt;URL: https://pay.example.com&lt;/font&gt;" vertex="1">
+          <mxGeometry height="65" width="250" x="1075" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#64B5F6;strokeWidth=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=4;fontStyle=1;fontSize=11;fontColor=#1565C0;" value="Private Subnet" vertex="1">
+          <mxGeometry height="225" width="370" x="1015" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#37474F;strokeWidth=2;fontStyle=1;fontSize=11;fontColor=#263238;shadow=1;" value="Payment Server&lt;br&gt;&lt;font style=&#39;font-weight:normal;font-size:10px;&#39;&gt;Node.js + PM2&lt;br&gt;(결제 처리)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="165" x="1035" y="495" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-31" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=12;fillColor=#E1F5FE;strokeColor=#0277BD;strokeWidth=2;fontStyle=1;fontSize=11;fontColor=#01579B;" value="Payment DB&lt;br&gt;&lt;font style=&#39;font-weight:normal;font-size:10px;&#39;&gt;MySQL&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="105" x="1255" y="495" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=10;spacingTop=6;fontStyle=1;fontSize=12;fontColor=#2E7D32;" value="VPC - Dashboard Server (Independent)" vertex="1">
+          <mxGeometry height="420" width="410" x="1435" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#81C784;strokeWidth=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=4;fontStyle=1;fontSize=11;fontColor=#2E7D32;" value="Public Subnet" vertex="1">
+          <mxGeometry height="120" width="370" x="1455" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#EF6C00;strokeWidth=2;fontStyle=1;fontSize=11;fontColor=#E65100;" value="ALB (Dashboard)&lt;br&gt;&lt;font style=&#39;font-weight:normal;font-size:10px;&#39;&gt;URL: https://admin.example.com&lt;/font&gt;" vertex="1">
+          <mxGeometry height="65" width="250" x="1515" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-35" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#64B5F6;strokeWidth=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=4;fontStyle=1;fontSize=11;fontColor=#1565C0;" value="Private Subnet" vertex="1">
+          <mxGeometry height="225" width="370" x="1455" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-36" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#37474F;strokeWidth=2;fontStyle=1;fontSize=11;fontColor=#263238;shadow=1;" value="Dashboard Server&lt;br&gt;&lt;font style=&#39;font-weight:normal;font-size:10px;&#39;&gt;DB 통합 모니터링&lt;br&gt;(Auth / Payment / Log DB)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="230" x="1525" y="495" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E7D32;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=10;spacingTop=6;fontStyle=1;fontSize=12;fontColor=#2E7D32;" value="VPC - Log Server (Independent)" vertex="1">
+          <mxGeometry height="345" width="1290" x="555" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#81C784;strokeWidth=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=4;fontStyle=1;fontSize=11;fontColor=#2E7D32;" value="Public Subnet" vertex="1">
+          <mxGeometry height="290" width="370" x="575" y="745" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#EF6C00;strokeWidth=2;fontStyle=1;fontSize=11;fontColor=#E65100;" value="ALB (Log Server)&lt;br&gt;&lt;font style=&#39;font-weight:normal;font-size:10px;&#39;&gt;URL: https://log.example.com&lt;/font&gt;" vertex="1">
+          <mxGeometry height="75" width="250" x="635" y="835" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-40" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#64B5F6;strokeWidth=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=4;fontStyle=1;fontSize=11;fontColor=#1565C0;" value="Private Subnet" vertex="1">
+          <mxGeometry height="290" width="850" x="975" y="745" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-41" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#37474F;strokeWidth=2;fontStyle=1;fontSize=11;fontColor=#263238;shadow=1;" value="Log Server&lt;br&gt;&lt;font style=&#39;font-weight:normal;font-size:10px;&#39;&gt;Node.js + PM2&lt;br&gt;(로그 수집 및 분기 저장)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="200" x="1045" y="825" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-42" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=12;fillColor=#E1F5FE;strokeColor=#0277BD;strokeWidth=2;fontStyle=1;fontSize=11;fontColor=#01579B;" value="Game Server Log DB&lt;br&gt;&lt;font style=&#39;font-weight:normal;font-size:10px;&#39;&gt;MySQL&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="150" x="1450" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-43" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=12;fillColor=#E8F5E9;strokeColor=#2E7D32;strokeWidth=2;fontStyle=1;fontSize=11;fontColor=#1B5E20;" value="Game App Log DB&lt;br&gt;&lt;font style=&#39;font-weight:normal;font-size:10px;&#39;&gt;MongoDB&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="150" x="1450" y="910" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-44" edge="1" parent="1" source="WkAk4TYfgcgTDfxQpoMT-12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#212121;strokeWidth=2;fontSize=10;fontStyle=1;startArrow=classic;endArrow=classic;" target="WkAk4TYfgcgTDfxQpoMT-16" value="Game Play">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="265" y="160" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-45" edge="1" parent="1" source="WkAk4TYfgcgTDfxQpoMT-12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#212121;strokeWidth=2;fontSize=10;fontStyle=1;startArrow=classic;endArrow=classic;" target="WkAk4TYfgcgTDfxQpoMT-22" value="Login / Auth">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="760" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-46" edge="1" parent="1" source="WkAk4TYfgcgTDfxQpoMT-12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#212121;strokeWidth=2;fontSize=10;fontStyle=1;startArrow=classic;endArrow=classic;" target="WkAk4TYfgcgTDfxQpoMT-28" value="Payment">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1200" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-47" edge="1" parent="1" source="WkAk4TYfgcgTDfxQpoMT-12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1976D2;strokeWidth=2;dashed=1;fontSize=10;fontStyle=1;" target="WkAk4TYfgcgTDfxQpoMT-39" value="App Log">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="510" y="130" />
+              <mxPoint x="510" y="872" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-48" edge="1" parent="1" source="WkAk4TYfgcgTDfxQpoMT-11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#D32F2F;strokeWidth=2;fontSize=10;fontStyle=1;" target="WkAk4TYfgcgTDfxQpoMT-34" value="Admin Access">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="15" />
+              <mxPoint x="1640" y="15" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-49" edge="1" parent="1" source="WkAk4TYfgcgTDfxQpoMT-18" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1976D2;strokeWidth=2;dashed=1;fontSize=10;fontStyle=1;" target="WkAk4TYfgcgTDfxQpoMT-39" value="Server Log (HTTPS URL)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="265" y="872" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-50" edge="1" parent="1" source="WkAk4TYfgcgTDfxQpoMT-16" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#455A64;strokeWidth=2;fontSize=10;" target="WkAk4TYfgcgTDfxQpoMT-18" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-51" edge="1" parent="1" source="WkAk4TYfgcgTDfxQpoMT-22" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#455A64;strokeWidth=2;fontSize=10;" target="WkAk4TYfgcgTDfxQpoMT-24" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-52" edge="1" parent="1" source="WkAk4TYfgcgTDfxQpoMT-28" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#455A64;strokeWidth=2;fontSize=10;" target="WkAk4TYfgcgTDfxQpoMT-30" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-53" edge="1" parent="1" source="WkAk4TYfgcgTDfxQpoMT-34" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#455A64;strokeWidth=2;fontSize=10;" target="WkAk4TYfgcgTDfxQpoMT-36" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-54" edge="1" parent="1" source="WkAk4TYfgcgTDfxQpoMT-39" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#455A64;strokeWidth=2;fontSize=10;" target="WkAk4TYfgcgTDfxQpoMT-41" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-55" edge="1" parent="1" source="WkAk4TYfgcgTDfxQpoMT-24" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#455A64;strokeWidth=2;fontSize=10;" target="WkAk4TYfgcgTDfxQpoMT-25" value="Read/Write">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-56" edge="1" parent="1" source="WkAk4TYfgcgTDfxQpoMT-30" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#455A64;strokeWidth=2;fontSize=10;" target="WkAk4TYfgcgTDfxQpoMT-31" value="Read/Write">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-57" edge="1" parent="1" source="WkAk4TYfgcgTDfxQpoMT-41" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#455A64;strokeWidth=2;fontSize=10;" target="WkAk4TYfgcgTDfxQpoMT-42" value="Game Server Log">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1330" y="855" />
+              <mxPoint x="1330" y="815" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-58" edge="1" parent="1" source="WkAk4TYfgcgTDfxQpoMT-41" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#455A64;strokeWidth=2;fontSize=10;" target="WkAk4TYfgcgTDfxQpoMT-43" value="Game App Log">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1330" y="890" />
+              <mxPoint x="1330" y="955" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-59" edge="1" parent="1" source="WkAk4TYfgcgTDfxQpoMT-36" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1976D2;strokeWidth=2;dashed=1;fontSize=10;fontStyle=1;" target="WkAk4TYfgcgTDfxQpoMT-25" value="Monitor">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1640" y="695" />
+              <mxPoint x="867" y="695" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-60" edge="1" parent="1" source="WkAk4TYfgcgTDfxQpoMT-36" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1976D2;strokeWidth=2;dashed=1;fontSize=10;fontStyle=1;" target="WkAk4TYfgcgTDfxQpoMT-31" value="Monitor">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1640" y="695" />
+              <mxPoint x="1307" y="695" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-61" edge="1" parent="1" source="WkAk4TYfgcgTDfxQpoMT-36" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1976D2;strokeWidth=2;dashed=1;fontSize=10;fontStyle=1;" target="WkAk4TYfgcgTDfxQpoMT-42" value="Monitor">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1720" y="815" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WkAk4TYfgcgTDfxQpoMT-62" edge="1" parent="1" source="WkAk4TYfgcgTDfxQpoMT-36" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1976D2;strokeWidth=2;dashed=1;fontSize=10;fontStyle=1;" target="WkAk4TYfgcgTDfxQpoMT-43" value="Monitor">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1760" y="955" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="eRrVGdzreUwuRbUXvzh3" name="페이지-6">
+    <mxGraphModel dx="2446" dy="1333" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="VJFvT75kRv6wYJxEum-S-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#BDBDBD;verticalAlign=top;align=left;spacingLeft=10;spacingTop=6;fontSize=12;shadow=1;" value="&lt;b&gt;Traffic Legend&lt;/b&gt;" vertex="1">
+          <mxGeometry height="115" width="380" x="1530" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-2" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="10" width="10" x="1545" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-3" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" value="User Traffic (HTTPS URL -&gt; ALB)" vertex="1">
+          <mxGeometry height="22" width="270" x="1620" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-4" edge="1" parent="1" source="VJFvT75kRv6wYJxEum-S-2" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#212121;strokeWidth=2;" target="VJFvT75kRv6wYJxEum-S-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-5" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="10" width="10" x="1545" y="84" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-6" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" value="Admin / Monitoring Traffic" vertex="1">
+          <mxGeometry height="22" width="270" x="1620" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-7" edge="1" parent="1" source="VJFvT75kRv6wYJxEum-S-5" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#D32F2F;strokeWidth=2;" target="VJFvT75kRv6wYJxEum-S-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-8" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="10" width="10" x="1545" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-9" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" value="Log &amp; Internal DB Monitoring Traffic" vertex="1">
+          <mxGeometry height="22" width="270" x="1620" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-10" edge="1" parent="1" source="VJFvT75kRv6wYJxEum-S-8" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#1976D2;strokeWidth=2;dashed=1;" target="VJFvT75kRv6wYJxEum-S-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-11" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#232F3E;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=1;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.user;" value="Admin / Operator" vertex="1">
+          <mxGeometry height="55" width="55" x="245" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-12" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#232F3E;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=1;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.mobile_client;" value="User / Game App&lt;br&gt;&lt;font style=&#39;font-weight:normal;font-size:10px;&#39;&gt;(Mobile / PC)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="65" width="42" x="820" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-13" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=13;fontStyle=1;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_aws_cloud_alt;strokeColor=#232F3E;fillColor=#FAFAFA;verticalAlign=top;align=left;spacingLeft=35;fontColor=#232F3E;dashed=0;strokeWidth=2;" value="AWS Cloud" vertex="1">
+          <mxGeometry height="960" width="480" x="30" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-14" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=1;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_region;strokeColor=#00A4A6;fillColor=none;verticalAlign=top;align=left;spacingLeft=35;fontColor=#00A4A6;dashed=1;strokeWidth=1;" value="AWS Region" vertex="1">
+          <mxGeometry height="902" width="444" x="48" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-15" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=1;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_vpc2;strokeColor=#248814;fillColor=#FFFFFF;verticalAlign=top;align=left;spacingLeft=32;fontColor=#248814;dashed=0;strokeWidth=2;" value="VPC (Game Server)" vertex="1">
+          <mxGeometry height="842" width="408" x="66" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-16" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=11;fontStyle=1;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;grStroke=0;strokeColor=#248814;fillColor=#EBF5E6;verticalAlign=top;align=left;spacingLeft=30;fontColor=#248814;dashed=0;" value="Public Subnet" vertex="1">
+          <mxGeometry height="195" width="368" x="86" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-17" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#8C4FFF;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=1;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.application_load_balancer;" value="Application Load Balancer&lt;br&gt;(ALB - Game)&lt;br&gt;&lt;font style=&#39;font-weight:normal;font-size:10px;&#39;&gt;URL: https://game.example.com&lt;/font&gt;" vertex="1">
+          <mxGeometry height="64" width="64" x="238" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-18" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=11;fontStyle=1;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;grStroke=0;strokeColor=#0073BB;fillColor=#E6F2FA;verticalAlign=top;align=left;spacingLeft=30;fontColor=#0073BB;dashed=0;" value="Private Subnet" vertex="1">
+          <mxGeometry height="555" width="368" x="86" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-19" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#ED7100;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=1;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.ec2;" value="Game Server&lt;br&gt;&lt;font style=&#39;font-weight:normal;font-size:10px;&#39;&gt;(AWS EC2)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="64" width="64" x="238" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-20" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#ED7100;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=1;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.auto_scaling2;" value="Auto Scaling" vertex="1">
+          <mxGeometry height="56" width="56" x="242" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#03C75A;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=14;spacingTop=8;fontStyle=1;fontSize=13;fontColor=#009A3E;" value="Naver Cloud Platform (NCP)" vertex="1">
+          <mxGeometry height="960" width="1380" x="540" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#00A4A6;strokeWidth=1;dashed=1;verticalAlign=top;align=left;spacingLeft=12;spacingTop=6;fontStyle=1;fontSize=12;fontColor=#00A4A6;" value="NCP Region" vertex="1">
+          <mxGeometry height="902" width="1344" x="558" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-23" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=1;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_vpc2;strokeColor=#248814;fillColor=#FFFFFF;verticalAlign=top;align=left;spacingLeft=32;fontColor=#248814;dashed=0;strokeWidth=2;" value="Auth Server VPC" vertex="1">
+          <mxGeometry height="440" width="420" x="576" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-24" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=11;fontStyle=1;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;grStroke=0;strokeColor=#248814;fillColor=#EBF5E6;verticalAlign=top;align=left;spacingLeft=30;fontColor=#248814;dashed=0;" value="Public Subnet" vertex="1">
+          <mxGeometry height="155" width="384" x="594" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-25" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#ED7100;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=1;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.application_load_balancer;" value="ALB (Auth)&lt;br&gt;&lt;font style=&#39;font-weight:normal;font-size:10px;&#39;&gt;URL: https://auth.example.com&lt;/font&gt;" vertex="1">
+          <mxGeometry height="56" width="56" x="758" y="348" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-26" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=11;fontStyle=1;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;grStroke=0;strokeColor=#0073BB;fillColor=#E6F2FA;verticalAlign=top;align=left;spacingLeft=30;fontColor=#0073BB;dashed=0;" value="Private Subnet" vertex="1">
+          <mxGeometry height="205" width="384" x="594" y="495" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-27" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#37474F;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=1;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.traditional_server;" value="Auth Server&lt;br&gt;&lt;font style=&#39;font-weight:normal;font-size:10px;&#39;&gt;(Node.js + PM2)&lt;br&gt;로그인 인증 / 계정 관리&lt;/font&gt;" vertex="1">
+          <mxGeometry height="64" width="54" x="638" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#43A047;strokeColor=#1B5E20;fontColor=#FFFFFF;fontStyle=1;fontSize=9;" value="JS" vertex="1">
+          <mxGeometry height="18" width="22" x="678" y="578" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-29" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#2E73B8;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=1;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.rds_mysql_instance;" value="Auth DB&lt;br&gt;&lt;font style=&#39;font-weight:normal;font-size:10px;&#39;&gt;(MySQL)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="58" width="58" x="855" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-30" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=1;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_vpc2;strokeColor=#248814;fillColor=#FFFFFF;verticalAlign=top;align=left;spacingLeft=32;fontColor=#248814;dashed=0;strokeWidth=2;" value="Payment Server VPC" vertex="1">
+          <mxGeometry height="440" width="420" x="1020" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-31" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=11;fontStyle=1;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;grStroke=0;strokeColor=#248814;fillColor=#EBF5E6;verticalAlign=top;align=left;spacingLeft=30;fontColor=#248814;dashed=0;" value="Public Subnet" vertex="1">
+          <mxGeometry height="155" width="384" x="1038" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-32" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#ED7100;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=1;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.application_load_balancer;" value="ALB (Payment)&lt;br&gt;&lt;font style=&#39;font-weight:normal;font-size:10px;&#39;&gt;URL: https://pay.example.com&lt;/font&gt;" vertex="1">
+          <mxGeometry height="56" width="56" x="1202" y="348" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-33" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=11;fontStyle=1;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;grStroke=0;strokeColor=#0073BB;fillColor=#E6F2FA;verticalAlign=top;align=left;spacingLeft=30;fontColor=#0073BB;dashed=0;" value="Private Subnet" vertex="1">
+          <mxGeometry height="205" width="384" x="1038" y="495" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-34" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#37474F;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=1;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.traditional_server;" value="Payment Server&lt;br&gt;&lt;font style=&#39;font-weight:normal;font-size:10px;&#39;&gt;(Node.js + PM2)&lt;br&gt;결제 처리&lt;/font&gt;" vertex="1">
+          <mxGeometry height="64" width="54" x="1082" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#43A047;strokeColor=#1B5E20;fontColor=#FFFFFF;fontStyle=1;fontSize=9;" value="JS" vertex="1">
+          <mxGeometry height="18" width="22" x="1122" y="578" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-36" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#2E73B8;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=1;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.rds_mysql_instance;" value="Payment DB&lt;br&gt;&lt;font style=&#39;font-weight:normal;font-size:10px;&#39;&gt;(MySQL)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="58" width="58" x="1300" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-37" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=1;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_vpc2;strokeColor=#248814;fillColor=#FFFFFF;verticalAlign=top;align=left;spacingLeft=32;fontColor=#248814;dashed=0;strokeWidth=2;" value="Dashboard Server VPC" vertex="1">
+          <mxGeometry height="440" width="420" x="1464" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-38" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=11;fontStyle=1;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;grStroke=0;strokeColor=#248814;fillColor=#EBF5E6;verticalAlign=top;align=left;spacingLeft=30;fontColor=#248814;dashed=0;" value="Public Subnet" vertex="1">
+          <mxGeometry height="155" width="384" x="1482" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-39" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#ED7100;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=1;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.application_load_balancer;" value="ALB (Dashboard)&lt;br&gt;&lt;font style=&#39;font-weight:normal;font-size:10px;&#39;&gt;URL: https://admin.example.com&lt;/font&gt;" vertex="1">
+          <mxGeometry height="56" width="56" x="1646" y="348" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-40" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=11;fontStyle=1;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;grStroke=0;strokeColor=#0073BB;fillColor=#E6F2FA;verticalAlign=top;align=left;spacingLeft=30;fontColor=#0073BB;dashed=0;" value="Private Subnet" vertex="1">
+          <mxGeometry height="205" width="384" x="1482" y="495" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-41" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#1A73E8;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=1;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.cloudwatch;" value="Dashboard Server&lt;br&gt;&lt;font style=&#39;font-weight:normal;font-size:10px;&#39;&gt;(Monitoring &amp; Analytics)&lt;br&gt;Auth / Payment / Log DB 모니터링&lt;/font&gt;" vertex="1">
+          <mxGeometry height="64" width="64" x="1642" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-42" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=1;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_vpc2;strokeColor=#248814;fillColor=#FFFFFF;verticalAlign=top;align=left;spacingLeft=32;fontColor=#248814;dashed=0;strokeWidth=2;" value="Log Server VPC" vertex="1">
+          <mxGeometry height="375" width="1308" x="576" y="745" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-43" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=11;fontStyle=1;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;grStroke=0;strokeColor=#248814;fillColor=#EBF5E6;verticalAlign=top;align=left;spacingLeft=30;fontColor=#248814;dashed=0;" value="Public Subnet" vertex="1">
+          <mxGeometry height="315" width="384" x="594" y="785" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-44" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#ED7100;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=1;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.application_load_balancer;" value="ALB (Log)&lt;br&gt;&lt;font style=&#39;font-weight:normal;font-size:10px;&#39;&gt;URL: https://log.example.com&lt;/font&gt;" vertex="1">
+          <mxGeometry height="56" width="56" x="758" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-45" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=11;fontStyle=1;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_security_group;grStroke=0;strokeColor=#0073BB;fillColor=#E6F2FA;verticalAlign=top;align=left;spacingLeft=30;fontColor=#0073BB;dashed=0;" value="Private Subnet" vertex="1">
+          <mxGeometry height="315" width="882" x="1002" y="785" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-46" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#37474F;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=1;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.traditional_server;" value="Log Server&lt;br&gt;&lt;font style=&#39;font-weight:normal;font-size:10px;&#39;&gt;(Node.js + PM2)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="64" width="54" x="1110" y="895" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-47" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#43A047;strokeColor=#1B5E20;fontColor=#FFFFFF;fontStyle=1;fontSize=9;" value="JS" vertex="1">
+          <mxGeometry height="18" width="22" x="1150" y="938" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-48" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#2E73B8;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=1;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.rds_mysql_instance;" value="Log DB&lt;br&gt;&lt;font style=&#39;font-weight:normal;font-size:10px;&#39;&gt;(MySQL)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="58" width="58" x="1475" y="815" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-49" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#2E7D32;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=1;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.documentdb_with_mongodb_compatibility;" value="MongoDB&lt;br&gt;&lt;font style=&#39;font-weight:normal;font-size:10px;&#39;&gt;(MongoDB)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="58" width="58" x="1475" y="975" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-50" edge="1" parent="1" source="VJFvT75kRv6wYJxEum-S-12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#212121;strokeWidth=2;fontSize=10;fontStyle=1;startArrow=classic;endArrow=classic;" target="VJFvT75kRv6wYJxEum-S-17" value="Game Play">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="270" y="145" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-51" edge="1" parent="1" source="VJFvT75kRv6wYJxEum-S-12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#212121;strokeWidth=2;fontSize=10;fontStyle=1;startArrow=classic;endArrow=classic;" target="VJFvT75kRv6wYJxEum-S-25" value="Login / Auth">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="786" y="175" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-52" edge="1" parent="1" source="VJFvT75kRv6wYJxEum-S-12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#212121;strokeWidth=2;fontSize=10;fontStyle=1;startArrow=classic;endArrow=classic;" target="VJFvT75kRv6wYJxEum-S-32" value="Payment">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1230" y="165" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-53" edge="1" parent="1" source="VJFvT75kRv6wYJxEum-S-12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1976D2;strokeWidth=2;dashed=1;fontSize=10;fontStyle=1;" target="VJFvT75kRv6wYJxEum-S-44" value="App Log">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="522" y="115" />
+              <mxPoint x="522" y="928" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-54" edge="1" parent="1" source="VJFvT75kRv6wYJxEum-S-11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#D32F2F;strokeWidth=2;fontSize=10;fontStyle=1;" target="VJFvT75kRv6wYJxEum-S-39" value="Admin / Monitoring Traffic">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="272" y="15" />
+              <mxPoint x="1674" y="15" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-55" edge="1" parent="1" source="VJFvT75kRv6wYJxEum-S-19" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1976D2;strokeWidth=2;dashed=1;fontSize=10;fontStyle=1;" target="VJFvT75kRv6wYJxEum-S-44" value="Game Server Log (URL)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="270" y="928" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-56" edge="1" parent="1" source="VJFvT75kRv6wYJxEum-S-17" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#37474F;strokeWidth=2;fontSize=10;fontStyle=1;" target="VJFvT75kRv6wYJxEum-S-19" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-57" edge="1" parent="1" source="VJFvT75kRv6wYJxEum-S-25" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#37474F;strokeWidth=2;fontSize=10;fontStyle=1;" target="VJFvT75kRv6wYJxEum-S-27" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-58" edge="1" parent="1" source="VJFvT75kRv6wYJxEum-S-32" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#37474F;strokeWidth=2;fontSize=10;fontStyle=1;" target="VJFvT75kRv6wYJxEum-S-34" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-59" edge="1" parent="1" source="VJFvT75kRv6wYJxEum-S-39" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#37474F;strokeWidth=2;fontSize=10;fontStyle=1;" target="VJFvT75kRv6wYJxEum-S-41" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-60" edge="1" parent="1" source="VJFvT75kRv6wYJxEum-S-44" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#37474F;strokeWidth=2;fontSize=10;fontStyle=1;" target="VJFvT75kRv6wYJxEum-S-46" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-61" edge="1" parent="1" source="VJFvT75kRv6wYJxEum-S-27" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#37474F;strokeWidth=2;fontSize=10;fontStyle=1;" target="VJFvT75kRv6wYJxEum-S-29" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-62" edge="1" parent="1" source="VJFvT75kRv6wYJxEum-S-34" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#37474F;strokeWidth=2;fontSize=10;fontStyle=1;" target="VJFvT75kRv6wYJxEum-S-36" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-63" edge="1" parent="1" source="VJFvT75kRv6wYJxEum-S-46" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#37474F;strokeWidth=2;fontSize=10;fontStyle=1;" target="VJFvT75kRv6wYJxEum-S-48" value="Game Server Log (MySQL)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1310" y="915" />
+              <mxPoint x="1310" y="844" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-64" edge="1" parent="1" source="VJFvT75kRv6wYJxEum-S-46" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#37474F;strokeWidth=2;fontSize=10;fontStyle=1;" target="VJFvT75kRv6wYJxEum-S-49" value="Game App Log (MongoDB)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1310" y="940" />
+              <mxPoint x="1310" y="1004" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-65" edge="1" parent="1" source="VJFvT75kRv6wYJxEum-S-41" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1976D2;strokeWidth=2;dashed=1;fontSize=10;fontStyle=1;" target="VJFvT75kRv6wYJxEum-S-29" value="Read-only monitoring">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1674" y="730" />
+              <mxPoint x="884" y="730" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-66" edge="1" parent="1" source="VJFvT75kRv6wYJxEum-S-41" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1976D2;strokeWidth=2;dashed=1;fontSize=10;fontStyle=1;" target="VJFvT75kRv6wYJxEum-S-36" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1674" y="730" />
+              <mxPoint x="1329" y="730" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-67" edge="1" parent="1" source="VJFvT75kRv6wYJxEum-S-41" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1976D2;strokeWidth=2;dashed=1;fontSize=10;fontStyle=1;" target="VJFvT75kRv6wYJxEum-S-48" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1745" y="844" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VJFvT75kRv6wYJxEum-S-68" edge="1" parent="1" source="VJFvT75kRv6wYJxEum-S-41" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1976D2;strokeWidth=2;dashed=1;fontSize=10;fontStyle=1;" target="VJFvT75kRv6wYJxEum-S-49" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1795" y="1004" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
